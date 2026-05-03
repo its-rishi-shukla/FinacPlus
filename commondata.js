@@ -1,0 +1,5 @@
+module.exports = {
+  TIMEOUT_PROFILE: 15000,
+  TIMEOUT_LOGIN: 10000,
+  TIMEOUT_SEARCH: 500
+};
