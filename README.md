@@ -39,7 +39,7 @@ To set up and run this framework, ensure you have the following installed on you
 
 1. **Clone the repository** (if you haven't already):
    ```bash
-   git clone <repository_url>
+   git clone https://github.com/its-rishi-shukla/FinacPlus.git
    cd FinacPlus
    ```
 
